@@ -83,6 +83,14 @@ The manager lets you:
 
 ## Verification & Testing
 
+### Quick smoke test
+
+1. Open a supported chat with two harmless code blocks. Use invented filenames and sample text.
+2. Save one block and check its contents and extension. Then open the manager with **Alt+Shift+S**, select both blocks and download a ZIP.
+3. Inspect the archive without running the files. Confirm both snippets are present and their contents match. If the buttons are missing, reload the extension and refresh the chat tab.
+
+For bug reports, include your browser version, the [manifest version](manifest.json), the supported site and whether single-file or ZIP export failed. Remove private code, chat URLs and tokens.
+
 ### Quick Sanity Check
 
 1. ✅ Extension loads without errors in `chrome://extensions/`
